@@ -1,1 +1,5 @@
-github/workflows/
+Build Android APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
